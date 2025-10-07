@@ -31,16 +31,15 @@ package tat.mukhutdinov
 /**
  * # Pass arguments to main()
  *
+ * ## In Kotlin Playgrounds add argument to
+ * ```
+ * Program arguments
+ * ```
+ *
+ * ## In IDE
  * 1. Select *Run > Edit Configurations...*.
  * 2. Enter "Kotlin!" in the *Program arguments:* field, and click OK.
  *
- * Modify the code to print arg:
- *
- * ```kotlin
- * fun main(args: Array<String>) {
- *     println("Hello, ${args[0]}")
- * }
- * ```
  * Run the code and check console
  * ```
  * Hello, Kotlin!
@@ -48,7 +47,9 @@ package tat.mukhutdinov
  * Process finished with exit code 0
  * ```
  */
-val foo1 = Unit
+fun main(args: Array<String>) {
+    println("Hello, ${args[0]}")
+}
 
 /**
  * # (Almost) Everything is an expression
